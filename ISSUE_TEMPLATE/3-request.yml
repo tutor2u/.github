@@ -1,0 +1,31 @@
+name: Request
+description: Something a colleague or customer asked for
+type: Feature
+labels: ["request"]
+projects: ["tutor2u/30"]
+body:
+  - type: input
+    id: who
+    attributes:
+      label: Asked by
+      description: Who asked, how and when. For example, "Rebecca Clayton (customer services), by email, 17 December 2026". No email addresses.
+    validations:
+      required: true
+  - type: textarea
+    id: words
+    attributes:
+      label: What they asked
+      description: Their words, quoted, without greetings or signatures.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Anything else worth knowing, such as how it works today.
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "When it's decided, either way, tell the person who asked, and note in the issue that you have."

@@ -1,0 +1,11 @@
+name: Task
+description: A piece of work that isn't a bug or a feature, such as an upgrade, a refactor or docs
+type: Task
+projects: ["tutor2u/30"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What needs doing
+    validations:
+      required: true

@@ -1,0 +1,11 @@
+name: Feature
+description: Something new, or a change to how something works
+type: Feature
+projects: ["tutor2u/30"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What's wanted, and why
+    validations:
+      required: true
